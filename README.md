@@ -33,7 +33,7 @@ Notebooks and results are grouped by topic, with separate directories for work i
 
 Within each topic, `ongoing/` holds work in progress and `finished/` holds work selected for retention after review. Keep each retained run's configuration and outputs together.
 
-Notebooks are currently tracked in Git only after they’ve been reviewed and moved to notebooks/<topic>/finished/. Git ignores the ongoing/ directories and the entire results/ directory.
+Notebooks are currently tracked in Git only after they’ve been reviewed and moved to `notebooks/<topic>/finished/`. Git ignores the`ongoing/` directories and the entire `results/` directory.
 
 ## Experiment workflow
 
